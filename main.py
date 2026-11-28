@@ -1,4 +1,1 @@
-print("Hello, Git!")
-print("Version 2 — updated output")
-print("Output from main branch")
-print("Merged - conflict resolved")
+print("Hello, CSE103 LAB3")
